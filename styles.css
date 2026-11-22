@@ -161,17 +161,16 @@ hr.rule {
   font-weight: 500;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: var(--clay);
+  text-underline-offset: 0.35em;
   color: var(--forest);
-  border-bottom: 1px solid var(--clay);
-  padding-bottom: 0.35em;
-  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
-  white-space: nowrap;
+  transition: color 0.3s var(--ease), text-decoration-color 0.3s var(--ease);
 }
 
-.link-more:hover { color: var(--clay-deep); border-color: var(--clay-deep); }
+.link-more:hover { color: var(--clay-deep); text-decoration-color: var(--clay-deep); }
 
-.link-more::after { content: "  →"; }
+.link-more::after { content: "  →"; }
 
 /* ---------- Header ---------- */
 
@@ -627,6 +626,8 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
 .work-item:hover { background: var(--paper); }
 
 .work-item__num {
+  align-self: start;
+  padding-top: 0.55rem;
   font-family: var(--serif);
   font-size: 1rem;
   color: var(--clay);
