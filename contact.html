@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Book a Session — OpenMinded</title>
+<meta name="description" content="Connect with OpenMinded — separate inquiry pathways for individuals seeking services and professionals seeking supervision, consultation, placement, or training.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='none' stroke='%2321362a' stroke-width='6'/></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">OpenMinded</a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li>
+          <a href="index.html#work" data-dropdown aria-haspopup="true">For Individuals <span class="caret">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="psychotherapy.html">Psychotherapy</a></li>
+            <li><a href="breathwork.html">Conscious Connected Breathwork</a></li>
+            <li><a href="psilocybin.html">Oregon Psilocybin Services</a></li>
+            <li><a href="integration.html">Preparation &amp; Integration</a></li>
+            <li><a href="groups-retreats.html">Groups &amp; Retreats</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="institute.html" data-dropdown aria-haspopup="true">For Professionals <span class="caret">▾</span></a>
+          <ul class="dropdown">
+            <li><span class="dd-note">The OpenMinded Institute</span></li>
+            <li><a href="institute.html">Institute Overview</a></li>
+            <li><a href="institute.html#supervision">Clinical Supervision</a></li>
+            <li><a href="institute.html#internship">Internship &amp; Practicum</a></li>
+            <li><a href="institute.html#consultation">Professional Consultation</a></li>
+            <li><a href="institute.html#trainings">Trainings &amp; Workshops</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="nav-cta" href="contact.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= Hero ================= -->
+<section class="page-hero">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">OpenMinded</a> · Contact</p>
+    <span class="eyebrow">Contact · Book a Session</span>
+    <h1 class="h1">Begin where you are.</h1>
+    <p class="lede muted">You do not need to have everything figured out to begin exploring. Choose the pathway that fits, and share a little about what brings you.</p>
+  </div>
+</section>
+
+<!-- ================= Pathways ================= -->
+<section class="section--tight">
+  <div class="container pathways">
+    <article class="pathway reveal">
+      <h3 class="h3">For Individuals</h3>
+      <p class="pathway__tag">Personal growth and inner work</p>
+      <p>Inquiries about psychotherapy, breathwork, Oregon psilocybin services, preparation &amp; integration, and groups &amp; retreats. Each service has its own scope, consent process, and booking pathway — we'll route your inquiry accordingly.</p>
+    </article>
+    <article class="pathway reveal reveal--d1">
+      <h3 class="h3">For Professionals</h3>
+      <p class="pathway__tag">Clinical development and experiential learning</p>
+      <p>Inquiries about clinical supervision, internship and practicum placements, professional consultation, and trainings or workshops through The OpenMinded Institute.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= Form ================= -->
+<section class="section section--paper">
+  <div class="container grid-2">
+    <div>
+      <span class="eyebrow reveal">Inquiry form</span>
+      <h2 class="h2 reveal">Send a message</h2>
+      <div class="body-text mt-3">
+        <p class="reveal">This form opens your email app with a drafted message — nothing is sent through the website itself. Please share only what feels comfortable at this stage; detailed history belongs to the intake process that follows.</p>
+        <p class="reveal"><strong>Please note:</strong> this pathway is not monitored for emergencies. If you or someone you know is in crisis, call or text <a href="tel:988" class="text-link">988</a> or dial 911.</p>
+      </div>
+      <div class="info-panel info-panel--sage mt-4 reveal">
+        <h3>What happens next</h3>
+        <ul class="dotted">
+          <li>You will receive a reply to arrange an initial conversation.</li>
+          <li>Clinical, breathwork, psilocybin, and retreat inquiries are handled separately, with the appropriate screening and consent steps for each.</li>
+          <li>Professional inquiries are directed to the relevant Institute offering.</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <!-- TODO: replace data-email with the real inquiry address, or point this form at a form service (e.g. Formspree) -->
+      <form id="inquiry-form" data-email="connect@openminded.example" class="reveal">
+        <div class="form-grid">
+          <div class="field full">
+            <label>I am reaching out as</label>
+            <div class="choice-row">
+              <label class="choice"><input type="radio" name="pathway" value="Individual" checked><span>An individual</span></label>
+              <label class="choice"><input type="radio" name="pathway" value="Professional"><span>A professional</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field full">
+            <label for="f-interest">I'm interested in</label>
+            <select id="f-interest" name="interest">
+              <option value="">Choose a service…</option>
+              <optgroup label="For Individuals">
+                <option>Psychotherapy</option>
+                <option>Conscious Connected Breathwork</option>
+                <option>Oregon Psilocybin Services</option>
+                <option>Preparation &amp; Integration</option>
+                <option>Groups &amp; Retreats</option>
+              </optgroup>
+              <optgroup label="For Professionals">
+                <option>Clinical Supervision</option>
+                <option>Internship &amp; Practicum</option>
+                <option>Professional Consultation</option>
+                <option>Trainings &amp; Workshops</option>
+                <option>Continuing Professional Development</option>
+              </optgroup>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" placeholder="A few sentences about what brings you — no need for detail yet." required></textarea>
+          </div>
+          <div class="field full">
+            <label class="consent">
+              <input type="checkbox" required>
+              <span>I understand this form is for general inquiries only — not for emergencies or detailed clinical information — and that each service follows its own screening, consent, and booking process.</span>
+            </label>
+          </div>
+          <div class="field full">
+            <button type="submit" class="btn btn--primary">Send Inquiry</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html">OpenMinded</a>
+        <p class="tagline">Coming home to yourself.</p>
+        <p>Psychology · Breathwork · Integration · Education</p>
+        <p class="crisis-note">If you or someone you know is in crisis, call or text <a href="tel:988">988</a> — the Suicide &amp; Crisis Lifeline — or dial 911.</p>
+      </div>
+      <div class="footer-col">
+        <h4>For Individuals</h4>
+        <ul>
+          <li><a href="psychotherapy.html">Psychotherapy</a></li>
+          <li><a href="breathwork.html">Conscious Connected Breathwork</a></li>
+          <li><a href="psilocybin.html">Oregon Psilocybin Services</a></li>
+          <li><a href="integration.html">Preparation &amp; Integration</a></li>
+          <li><a href="groups-retreats.html">Groups &amp; Retreats</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>For Professionals</h4>
+        <ul>
+          <li><a href="institute.html">The OpenMinded Institute</a></li>
+          <li><a href="institute.html#supervision">Clinical Supervision</a></li>
+          <li><a href="institute.html#internship">Internship &amp; Practicum</a></li>
+          <li><a href="institute.html#consultation">Professional Consultation</a></li>
+          <li><a href="institute.html#trainings">Trainings &amp; Workshops</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>OpenMinded</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact &amp; Booking</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p class="disclaimer">OpenMinded offers distinct services with separate scopes, eligibility requirements, informed-consent processes, and booking procedures. Oregon psilocybin services are provided within the applicable Oregon regulatory framework and are separate from psychotherapy and other behavioral health services.</p>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> OpenMinded · Oregon</span>
+        <span>Coming home to yourself.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
