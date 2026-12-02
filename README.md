@@ -32,9 +32,7 @@ No build step — plain HTML/CSS/JS. Deployable as-is to any static host
 
 - [ ] **Credentials** — confirm exact license type/numbers + Oregon psilocybin
       facilitator license status; placeholders marked with `TODO` comments
-      in `about.html`, `psychotherapy.html`, `psilocybin.html`
-- [ ] **Portrait** — replace `assets/silhouette.jpg` on the About page with a
-      professional photo of Angela
+      in `about.html`, `psychotherapy.html`, `psilocybin.html` (founder: Angela Listy)
 - [ ] **Email** — replace `data-email="connect@openminded.example"` in
       `contact.html` (the form currently opens the visitor's mail app; or point
       it at a form service like Formspree)
