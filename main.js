@@ -44,9 +44,13 @@
     });
   });
 
-  // Escape closes menus
+  // Escape closes menus and returns focus to the toggle
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
+      if (document.body.classList.contains("menu-open") && toggle) {
+        toggle.focus();
+        toggle.setAttribute("aria-expanded", "false");
+      }
       document.body.classList.remove("menu-open");
       document.querySelectorAll(".nav-list > li.open").forEach(function (li) {
         li.classList.remove("open");
@@ -77,11 +81,22 @@
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-  // Contact form → mailto composer (no backend required)
+  // Contact form → mailto composer (no backend required).
+  // While data-email is unset or a placeholder, submissions are stopped
+  // and nothing leaves the page.
   var form = document.getElementById("inquiry-form");
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      var to = form.getAttribute("data-email") || "";
+      var status = document.getElementById("form-status");
+      var domain = to.split("@")[1] || "";
+      if (!to || domain === "openminded.example" || domain.slice(-8) === ".example") {
+        if (status) {
+          status.textContent = "Online inquiries are being set up — nothing was sent, and nothing you entered leaves this page.";
+        }
+        return;
+      }
       var data = new FormData(form);
       var pathway = data.get("pathway") || "General";
       var interest = data.get("interest") || "";
@@ -96,13 +111,11 @@
         "Pathway: " + pathway + (interest ? " (" + interest + ")" : "") + "\n\n" +
         message;
 
-      var to = form.getAttribute("data-email") || "";
       window.location.href =
         "mailto:" + to +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
 
-      var status = document.getElementById("form-status");
       if (status) {
         status.textContent = "Your email app should now open with a drafted message. If it doesn't, please write to " + to + " directly.";
       }

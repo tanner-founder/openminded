@@ -80,7 +80,7 @@
       <span class="eyebrow reveal">Inquiry form</span>
       <h2 class="h2 reveal">Send a message</h2>
       <div class="body-text mt-3">
-        <p class="reveal">This form opens your email app with a drafted message — nothing is sent through the website itself. Please share only what feels comfortable at this stage; detailed history belongs to the intake process that follows.</p>
+        <p class="reveal">Online inquiries are being set up — this form is not yet connected, so nothing you enter is sent or stored. When it goes live, it will open your email app with a drafted message. Please share only what feels comfortable at that stage; detailed history belongs to the intake process that follows.</p>
         <p class="reveal"><strong>Please note:</strong> this pathway is not monitored for emergencies. If you or someone you know is in crisis, call or text <a href="tel:988" class="text-link">988</a> or dial 911.</p>
       </div>
       <div class="info-panel info-panel--sage mt-4 reveal">
@@ -93,7 +93,7 @@
       </div>
     </div>
     <div>
-      <!-- TODO: replace data-email with the real inquiry address, or point this form at a form service (e.g. Formspree) -->
+      <!-- TODO: set data-email to the real inquiry address (or wire a form service); until then the submit handler shows a not-connected notice and sends nothing -->
       <form id="inquiry-form" data-email="connect@openminded.example" class="reveal">
         <div class="form-grid">
           <div class="field full">
@@ -144,6 +144,7 @@
           </div>
           <div class="field full">
             <button type="submit" class="btn btn--primary">Send Inquiry</button>
+            <p class="form-note small muted serif-i">Not yet connected — nothing you enter is sent or stored.</p>
             <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
           </div>
         </div>

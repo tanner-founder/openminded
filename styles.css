@@ -30,6 +30,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; }
+[id] { scroll-margin-top: 96px; }
 
 body {
   font-family: var(--serif);
@@ -863,6 +864,15 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
 .credentials h4:first-of-type { margin-top: 0; }
 .credentials .dotted li { margin-bottom: 0.55em; }
 
+/* ---------- Homepage credential line ---------- */
+
+.cred-line {
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  max-width: 36ch;
+}
+
 /* ---------- Info panel ---------- */
 
 .info-panel {
@@ -1041,7 +1051,8 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
 
 .consent input { margin-top: 4px; accent-color: var(--forest); }
 
-.form-status { font-size: 0.95rem; margin-top: 1rem; color: var(--forest); }
+.form-note { margin-top: 0.9rem; }
+.form-status { font-size: 0.95rem; margin-top: 0.6rem; color: var(--forest); }
 
 /* ---------- Reveal animation ---------- */
 
@@ -1056,6 +1067,7 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
 .reveal--d2 { transition-delay: 0.24s; }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
