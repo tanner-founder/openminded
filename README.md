@@ -30,9 +30,10 @@ No build step — plain HTML/CSS/JS. Deployable as-is to any static host
 
 ## Before launch (from the strategy doc)
 
-- [ ] **Credentials** — confirm exact license type/numbers + Oregon psilocybin
-      facilitator license status; placeholders marked with `TODO` comments
-      in `about.html`, `psychotherapy.html`, `psilocybin.html` (founder: Angela Listy)
+- [x] **Credentials** — published on `about.html` for Angela Listy: Oregon LPC
+      C-7401, Washington LMHC LH60825857, Oregon psilocybin facilitator license
+      FL-6836c96e, psilocybin worker permit (type only), NPI 1518444033 —
+      each linked to its public verification page
 - [ ] **Email** — replace `data-email="connect@openminded.example"` in
       `contact.html` (the form currently opens the visitor's mail app; or point
       it at a form service like Formspree)

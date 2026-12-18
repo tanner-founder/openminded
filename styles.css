@@ -840,6 +840,29 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
   background: var(--sage);
 }
 
+
+/* ---------- Credentials ---------- */
+
+.credentials {
+  margin-top: 2.8rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.credentials h3 { font-size: 1.35rem; margin-bottom: 1.6rem; }
+
+.credentials h4 {
+  font-size: 1.02rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: normal;
+  color: var(--clay-deep);
+  margin: 1.6rem 0 0.8rem;
+}
+
+.credentials h4:first-of-type { margin-top: 0; }
+.credentials .dotted li { margin-bottom: 0.55em; }
+
 /* ---------- Info panel ---------- */
 
 .info-panel {
