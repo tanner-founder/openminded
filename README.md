@@ -18,7 +18,7 @@ No build step — plain HTML/CSS/JS. Deployable as-is to any static host
 
 | File | Page |
 |---|---|
-| `index.html` | Home — philosophy, two pathways, services, Institute, about, CTA |
+| `index.html` | Home — Angela's portrait, individual services (`#work`), Institute (`#institute`), founder's note (`#philosophy`) |
 | `psychotherapy.html` | Psychotherapy (clinical services, approach, availability, inquiry) |
 | `breathwork.html` | Conscious Connected Breathwork (formats, session arc, contraindications) |
 | `psilocybin.html` | Oregon Psilocybin Services (eligibility, prep → administration → integration) |
@@ -34,9 +34,8 @@ No build step — plain HTML/CSS/JS. Deployable as-is to any static host
       C-7401, Washington LMHC LH60825857, Oregon psilocybin facilitator license
       FL-6836c96e, psilocybin worker permit (type only), NPI 1518444033 —
       each linked to its public verification page
-- [ ] **Email** — replace `data-email="connect@openminded.example"` in
-      `contact.html` (the form currently opens the visitor's mail app; or point
-      it at a form service like Formspree)
+- [ ] **Email** — inquiries remain offline pending an approved address.
+      `contact.html` has an empty `data-email` and a disabled fieldset.
 - [ ] **Fees / schedule** — session pricing, insurance/sliding scale, and the
       groups & retreats calendar are intentionally left for confirmation
 - [ ] **Compliance review** — breathwork contraindication list and psilocybin
@@ -45,8 +44,10 @@ No build step — plain HTML/CSS/JS. Deployable as-is to any static host
 
 ## Design system
 
-- Palette: warm ivory `#f3eee4`, charcoal `#2b2a25`, sage `#8d9c86`,
-  clay `#a9805f`, deep forest `#21362a`
-- Type: Fraunces (display serif) + Inter (text), via Google Fonts
+- Palette: ivory `#fbf1df`, ink `#301a20`, apricot `#ffc6a2`, oxblood `#32141e`
+- Local type: Times nameplate, Iowan Old Style/Georgia text, Avenir Next labels.
+- The cover pairs `assets/angela.jpg` with a stacked desktop nameplate.
+  On phones the name sits across the lower edge of the full-width portrait.
+  Separate directories link to all five individual services and five Institute sections.
 - Imagery: the four mood images extracted from the strategy PDF
   (`assets/forest.jpg`, `sculpture.jpg`, `silhouette.jpg`, `anatomy.jpg`)

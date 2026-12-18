@@ -54,6 +54,7 @@
       document.body.classList.remove("menu-open");
       document.querySelectorAll(".nav-list > li.open").forEach(function (li) {
         li.classList.remove("open");
+        li.querySelector("[data-dropdown]").setAttribute("aria-expanded", "false");
       });
     }
   });
