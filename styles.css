@@ -497,6 +497,66 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
 
 .hero .btn-row .btn--ghost-light:hover { transform: translateY(-2px); }
 
+
+/* Angela is the introduction; the existing forest stays as atmosphere. */
+.hero--angela { align-items: center; background: var(--forest-deep); }
+.hero--angela .hero__bg::after {
+  background: linear-gradient(100deg, rgba(19,33,24,.96), rgba(23,40,31,.83) 50%, rgba(23,40,31,.63));
+}
+.hero--angela .hero__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .82fr);
+  grid-template-areas: "identity portrait" "intro portrait";
+  column-gap: clamp(34px, 7vw, 100px);
+  padding-top: clamp(120px, 16vh, 178px);
+  padding-bottom: clamp(60px, 9vh, 106px);
+}
+.hero__identity { grid-area: identity; align-self: end; }
+.hero__intro { grid-area: intro; align-self: start; min-width: 0; }
+.hero--angela .wordmark-hero { margin: 0 0 1.05rem; letter-spacing: .18em; }
+.hero--angela h1 { max-width: none; font-size: clamp(3rem, 7vw, 6.8rem); text-wrap: balance; }
+.hero--angela .hero__sub { margin: .75rem 0 0; font-size: clamp(1.35rem, 3vw, 2.2rem); }
+.hero__summary { max-width: 42ch; margin-top: 1rem; color: var(--ivory); }
+.hero__credentials { margin-top: 1.25rem; font-size: .91rem; line-height: 1.55; }
+.hero__credentials a { color: var(--ivory); text-decoration: underline; text-underline-offset: .2em; }
+.hero__credential-break { display: none; }
+.hero--angela .btn-row { margin-top: 1.65rem; }
+.hero__portrait {
+  grid-area: portrait;
+  align-self: center;
+  justify-self: end;
+  width: min(100%, 460px);
+  margin: 0;
+  padding: clamp(6px, 1vw, 12px);
+  border: 1px solid rgba(243,238,228,.4);
+}
+.hero__portrait img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 4 / 4.7;
+  object-fit: cover;
+  object-position: center 37%;
+}
+#meet-angela, #licenses { scroll-margin-top: 110px; }
+
+@media (max-width: 740px) {
+  .hero--angela .hero__content {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "identity" "portrait" "intro";
+    row-gap: 18px;
+    padding-top: 106px;
+    padding-bottom: 50px;
+  }
+  .hero--angela h1 { font-size: clamp(2.5rem, 11vw, 4.8rem); text-wrap: unset; }
+  .hero--angela .wordmark-hero { margin-bottom: .45rem; font-size: .77rem; }
+  .hero__portrait { justify-self: start; width: min(100%, 380px); }
+  .hero__portrait img { aspect-ratio: 1.13; object-position: center 35%; }
+  .hero--angela .hero__sub { margin-top: 0; }
+  .hero__credentials span { display: none; }
+  .hero__credential-break { display: inline; }
+}
+
 .scroll-cue {
   position: absolute;
   right: clamp(24px, 5vw, 56px);
