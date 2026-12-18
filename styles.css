@@ -1051,25 +1051,28 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7.5px) ro
 
 .consent input { margin-top: 4px; accent-color: var(--forest); }
 
+.inquiry-fields { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.inquiry-fields :disabled { cursor: not-allowed; }
 .form-note { margin-top: 0.9rem; }
 .form-status { font-size: 0.95rem; margin-top: 0.6rem; color: var(--forest); }
 
 /* ---------- Reveal animation ---------- */
 
-.reveal {
+.reveal { transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+
+.reveal-ready .reveal {
   opacity: 0;
   transform: translateY(28px);
-  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 
-.reveal.is-visible { opacity: 1; transform: none; }
+.reveal-ready .reveal.is-visible, .reveal-ready .reveal:focus-within { opacity: 1; transform: none; }
 .reveal--d1 { transition-delay: 0.12s; }
 .reveal--d2 { transition-delay: 0.24s; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal-ready .reveal { opacity: 1; transform: none; }
 }
 
 /* ---------- Utility ---------- */

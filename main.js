@@ -73,6 +73,7 @@
       { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
     );
     revealEls.forEach(function (el) { io.observe(el); });
+    document.body.classList.add("reveal-ready");
   } else {
     revealEls.forEach(function (el) { el.classList.add("is-visible"); });
   }

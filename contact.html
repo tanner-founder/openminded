@@ -93,9 +93,9 @@
       </div>
     </div>
     <div>
-      <!-- TODO: set data-email to the real inquiry address (or wire a form service); until then the submit handler shows a not-connected notice and sends nothing -->
-      <form id="inquiry-form" data-email="connect@openminded.example" class="reveal">
-        <div class="form-grid">
+      <!-- TODO: connect an approved inquiry address, test the submission path, then enable the fieldset and update the availability copy. -->
+      <form id="inquiry-form" method="post" data-email="" class="reveal">
+        <fieldset disabled class="form-grid inquiry-fields">
           <div class="field full">
             <label>I am reaching out as</label>
             <div class="choice-row">
@@ -144,10 +144,10 @@
           </div>
           <div class="field full">
             <button type="submit" class="btn btn--primary">Send Inquiry</button>
-            <p class="form-note small muted serif-i">Not yet connected — nothing you enter is sent or stored.</p>
+            <p class="form-note small muted serif-i">Inquiries are not open yet. This form is disabled.</p>
             <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
           </div>
-        </div>
+        </fieldset>
       </form>
     </div>
   </div>
